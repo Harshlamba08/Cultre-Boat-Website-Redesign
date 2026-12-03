@@ -5,6 +5,10 @@ import about2 from "../assets/about-2.jpg";
 import about3 from "../assets/about-3.jpg";
 
 function About() {
+  const emailHref = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent)
+    ? "mailto:sanya@cultreboat.com"
+    : "https://mail.google.com/mail/?view=cm&fs=1&to=sanya@cultreboat.com";
+
   const people = [
     "MARKETERS",
     "COPYWRITERS",
@@ -235,12 +239,7 @@ function About() {
 
           <p>Let's create something meaningful together.</p>
 
-          <a
-            href="https://mail.google.com/mail/?view=cm&fs=1&to=sanya@cultreboat.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="about-contact-btn"
-          >
+          <a href={emailHref} className="about-contact-btn">
             START A CONVERSATION <span>↗</span>
           </a>
         </div>

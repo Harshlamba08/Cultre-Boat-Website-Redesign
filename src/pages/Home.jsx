@@ -11,6 +11,11 @@ import design7 from "../assets/design-7.webp";
 
 function Home() {
   const navigate = useNavigate();
+
+  const emailHref = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent)
+    ? "mailto:sanya@cultreboat.com"
+    : "https://mail.google.com/mail/?view=cm&fs=1&to=sanya@cultreboat.com";
+
   const scrollToWork = () => {
     document.getElementById("selected-work")?.scrollIntoView({
       behavior: "smooth",
@@ -145,12 +150,7 @@ function Home() {
         <h2>HAVE A STORY TO TELL?</h2>
         <p>LET'S WORK TOGETHER</p>
 
-        <a
-          className="contact-button"
-          href="https://mail.google.com/mail/?view=cm&fs=1&to=sanya@cultreboat.com"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
+        <a className="contact-button" href={emailHref}>
           GET IN TOUCH
         </a>
       </section>
