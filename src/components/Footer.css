@@ -1,0 +1,35 @@
+.footer {
+  padding: 60px 8% 30px;
+  background: #050F20;
+  text-align: center;
+}
+
+.footer h2 {
+  font-size: 28px;
+  letter-spacing: 3px;
+  margin-bottom: 15px;
+}
+
+.footer p {
+  color: #AEB8C7;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin: 30px 0;
+}
+
+.footer-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #D9A441;
+}
