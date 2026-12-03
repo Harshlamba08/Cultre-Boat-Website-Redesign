@@ -8,7 +8,7 @@ function IntroLoader() {
   useEffect(() => {
     const timer = setTimeout(() => {
       setVisible(false);
-    }, 2000);
+    }, 1800);
 
     return () => clearTimeout(timer);
   }, []);

@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { useState } from "react";
 import SideIcons from "./SideIcons";
 import "./Navbar.css";
@@ -13,19 +14,20 @@ function Navbar() {
         <div className="logo">CULTRE BOAT</div>
       </div>
 
-      <button
-        className="menu-toggle"
-        onClick={() => setMenuOpen(!menuOpen)}
-      >
+      <button className="menu-toggle" onClick={() => setMenuOpen(!menuOpen)}>
         {menuOpen ? "✕" : "☰"}
       </button>
 
       <div className={`nav-links ${menuOpen ? "active" : ""}`}>
-        <a href="/">Home</a>
-        <a href="/about">About</a>
-        <a href="/services">Services</a>
-        <a href="/work">Our Work</a>
-        <a href="/contact">Contact</a>
+        <Link to="/" onClick={() => setMenuOpen(false)}>
+          Home
+        </Link>
+        <Link to="/about" onClick={() => setMenuOpen(false)}>
+          About
+        </Link>
+        <a href="/#services">Services</a>
+        <a href="/#selected-work">Our Work</a>
+        <a href="/#contact">Contact</a>
       </div>
     </nav>
   );
