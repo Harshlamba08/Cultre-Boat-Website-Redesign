@@ -1,3 +1,4 @@
+import { useNavigate } from "react-router-dom";
 import "../pages/Home.css";
 
 import design1 from "../assets/design-1.webp";
@@ -9,6 +10,7 @@ import design6 from "../assets/design-6.webp";
 import design7 from "../assets/design-7.webp";
 
 function Home() {
+  const navigate = useNavigate();
   const scrollToWork = () => {
     document.getElementById("selected-work")?.scrollIntoView({
       behavior: "smooth",
@@ -25,9 +27,7 @@ function Home() {
           We bring brands to life through design, PR and social storytelling.
         </p>
 
-        <button onClick={scrollToWork}>
-          EXPLORE OUR WORK
-        </button>
+        <button onClick={scrollToWork}>EXPLORE OUR WORK</button>
 
         <div className="hero-collage">
           <div className="collage-image image-one">
@@ -63,8 +63,8 @@ function Home() {
             <span className="service-number">01 /</span>
             <h2>DESIGN</h2>
             <p>
-              Building distinctive visual identities and digital
-              experiences that make brands unforgettable.
+              Building distinctive visual identities and digital experiences
+              that make brands unforgettable.
             </p>
             <span className="service-arrow">↗</span>
           </div>
@@ -73,8 +73,8 @@ function Home() {
             <span className="service-number">02 /</span>
             <h2>PUBLIC RELATIONS</h2>
             <p>
-              Creating meaningful connections, brand visibility
-              and stories that people want to talk about.
+              Creating meaningful connections, brand visibility and stories that
+              people want to talk about.
             </p>
             <span className="service-arrow">↗</span>
           </div>
@@ -83,8 +83,8 @@ function Home() {
             <span className="service-number">03 /</span>
             <h2>SOCIAL</h2>
             <p>
-              Turning creative ideas into engaging digital
-              content that builds communities.
+              Turning creative ideas into engaging digital content that builds
+              communities.
             </p>
             <span className="service-arrow">↗</span>
           </div>
@@ -124,26 +124,19 @@ function Home() {
           </h2>
 
           <p>
-            We are a creative studio bringing brands to life through
-            strategy, design and digital storytelling. We create
-            meaningful experiences that connect brands with culture.
+            We are a creative studio bringing brands to life through strategy,
+            design and digital storytelling. We create meaningful experiences
+            that connect brands with culture.
           </p>
 
-          <button onClick={() => {
-            window.location.href = "/about";
-          }}>
+          <button onClick={() => navigate("/about")}>
             MORE ABOUT US <span>↗</span>
           </button>
         </div>
 
         <div className="about-image">
-          <img
-            src={design2}
-            alt="Cultre Boat creative fashion campaign"
-          />
-          <span className="about-image-caption">
-            CREATIVITY MEETS CULTURE
-          </span>
+          <img src={design2} alt="Cultre Boat creative fashion campaign" />
+          <span className="about-image-caption">CREATIVITY MEETS CULTURE</span>
         </div>
       </section>
 
