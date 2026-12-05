@@ -68,17 +68,6 @@ nav {
     gap: 9px;
   }
 
-  .side-icons {
-    display: flex;
-    align-items: center;
-    gap: 6px;
-  }
-
-  .side-icons svg {
-    width: 19px;
-    height: 25px;
-  }
-
   .brand-divider {
     height: 24px;
   }

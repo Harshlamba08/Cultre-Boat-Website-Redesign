@@ -1,6 +1,6 @@
 import "./About.css";
 
-import about1 from "../assets/about-1.jpeg";
+import about1 from "../assets/about-1.webp";
 import about2 from "../assets/about-2.jpg";
 import about3 from "../assets/about-3.jpg";
 

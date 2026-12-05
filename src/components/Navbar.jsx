@@ -25,9 +25,17 @@ function Navbar() {
         <Link to="/about" onClick={() => setMenuOpen(false)}>
           About
         </Link>
-        <a href="/#services">Services</a>
-        <a href="/#selected-work">Our Work</a>
-        <a href="/#contact">Contact</a>
+        <a href="/#services" onClick={() => setMenuOpen(false)}>
+          Services
+        </a>
+
+        <a href="/#selected-work" onClick={() => setMenuOpen(false)}>
+          Our Work
+        </a>
+
+        <a href="/#contact" onClick={() => setMenuOpen(false)}>
+          Contact
+        </a>
       </div>
     </nav>
   );

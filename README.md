@@ -1,16 +1,26 @@
-# React + Vite
+# Cultre Boat Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Project Overview
+Improved the existing Cultre Boat website to create a cleaner, more responsive, and user-friendly experience.
 
-Currently, two official plugins are available:
+## Changes & Improvements
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **UI and Layout:** Improved the overall design and layout to make the website more visually appealing.
 
-## React Compiler
+- **Responsive Navigation:** Improved the navigation menu by displaying direct navigation links on desktop screens while keeping the hamburger menu for mobile devices. This makes navigation easier across different screen sizes.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **About Page:** Improved the About page layout and presentation.
 
-## Expanding the ESLint configuration
+- **Image Optimization:** Compressed and converted images to WebP format to reduce file size and improve loading performance.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Responsive Design:** Improved layouts for mobile, tablet, and desktop screens to provide a consistent experience across devices.
+
+- **Styling:** Refined CSS styling for better visual consistency.
+
+## Technologies Used
+
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Vite
